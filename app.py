@@ -56,7 +56,7 @@ st.markdown("""
 st.markdown("""
 <div class="main-header">
     <h1>📋 Rekap Formulir Usulan Promosi</h1>
-    <p>Upload satu atau banyak file PDF · Ekstraksi otomatis dengan Groq AI (Gratis) · Export ke Excel</p>
+    <p>Upload satu atau banyak file PDF · Ekstraksi otomatis dengan AI · Export ke Excel</p>
 </div>
 """, unsafe_allow_html=True)
 
@@ -392,10 +392,4 @@ if st.session_state.results:
         st.caption("Excel berisi 3 sheet: **Ringkasan**, **Detail Kompetensi**, dan **Justifikasi**.")
 else:
     st.info("⬆️  Upload file PDF di atas, lalu klik **Proses Semua PDF** untuk memulai.")
-    with st.expander("ℹ️  Cara pakai"):
-        st.markdown("""
-1. Isi `GROQ_API_KEY` di dalam file `app.py` (daftar gratis di [console.groq.com](https://console.groq.com))
-2. **Upload** satu atau lebih PDF Formulir Usulan Promosi
-3. Klik **Proses Semua PDF**
-4. **Download Excel** rekap gabungan (3 sheet: Ringkasan, Detail Kompetensi, Justifikasi)
-        """)
+    
